@@ -1,0 +1,37 @@
+:root {
+  --cream: #faf5ec;
+  --cream-soft: #f4ecdd;
+  --cream-paper: #f6efdf;
+
+  --blush: #e7b8b0;
+  --blush-soft: #f0d0ca;
+  --blush-dust: #d99b91;
+
+  --lavender: #b6a6c9;
+  --lavender-soft: #d3c8e0;
+  --lavender-deep: #8d7ba6;
+
+  --plum: #2c2137;
+  --plum-deep: #1d1626;
+  --plum-soft: #3a2c49;
+
+  --bark: #3d3027;
+  --bark-soft: #5a4636;
+
+  --gold: #c9a96a;
+  --gold-soft: #e2c999;
+
+  --coral: #ed9aa6;
+  --coral-soft: #f8cdd3;
+  --butter: #f3d892;
+  --butter-soft: #f9ecc4;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
